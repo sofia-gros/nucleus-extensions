@@ -4,9 +4,9 @@
     {
       "id": "nucleus.minimap",
       "name": "Minimap",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
-      "description": "A minimap of the whole file beside each editor. Click or drag to scroll.",
+      "description": "A minimap of the whole file beside each editor — as blocks or as real characters. Click or drag to scroll.",
       "api": {
         "core": 1,
         "ui": 1
@@ -19,9 +19,9 @@
           "editor.side"
         ]
       },
-      "download": "archives/nucleus.minimap-1.0.0.tar.gz",
-      "sha256": "6635e614a2a9dda715e9706caa8f8387b02b745090e08acbe456cde8d96f2342",
-      "size": 29699,
+      "download": "archives/nucleus.minimap-1.1.0.tar.gz",
+      "sha256": "c6b4585ea37f36a8d426e5a4af70d1a130254c601279882c7af89f1562c87bd9",
+      "size": 36789,
       "repository": "https://github.com/sofia-gros/nucleus"
     }
   ]
