@@ -1,0 +1,4 @@
+# 公式の MiniMap。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/minimap
+download: archives/nucleus.minimap-1.0.0.tar.gz
+sha256: 6635e614a2a9dda715e9706caa8f8387b02b745090e08acbe456cde8d96f2342
+repository: https://github.com/sofia-gros/nucleus

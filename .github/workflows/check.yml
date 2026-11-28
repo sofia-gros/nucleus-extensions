@@ -1,0 +1,33 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: registry
+      - uses: actions/checkout@v4
+        with:
+          repository: sofia-gros/nucleus
+          ref: master
+          path: nucleus
+      - name: Install system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libxkbcommon-dev libxkbcommon-x11-dev libwayland-dev libvulkan-dev libx11-xcb-dev libfontconfig1-dev libfreetype-dev
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: nucleus
+      - name: Build nucleus-ext
+        run: cargo build -p nucleus-ext --release
+        working-directory: nucleus
+      - name: Validate every listing and check that index.json is up to date
+        run: ../nucleus/target/release/nucleus-ext index . --check
+        working-directory: registry
