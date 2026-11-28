@@ -1,4 +1,4 @@
-# 公式の MiniMap。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/minimap
-download: archives/nucleus.minimap-1.2.0.tar.gz
-sha256: c16ffebde35fdd8b3e4c1754dd14761b35823a1b1cea633e9740b5527fcc31a0
+# 公式の MiniMap（1.3.0 から Nucleus の拡張機能 API 1.4.0 = v0.1.0-alpha.5 以降が要る）。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/minimap
+download: archives/nucleus.minimap-1.3.0.tar.gz
+sha256: c85e1926f914634f50d68f15ad105e0eb300b83d6501b7a3a84a7f4bfe154b7e
 repository: https://github.com/sofia-gros/nucleus
