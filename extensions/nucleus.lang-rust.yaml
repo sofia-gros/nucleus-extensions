@@ -2,3 +2,7 @@
 download: archives/nucleus.lang-rust-1.0.0.tar.gz
 sha256: ab0e719226e07dc71c8c8b14010a9c18b36da101a5957a2260ec040bf0c01f75
 repository: https://github.com/sofia-gros/nucleus
+history:
+  - version: 1.0.0
+    date: "2026-11-29"
+    notes: Nucleus の組み込みから、拡張機能の一覧へ移した。

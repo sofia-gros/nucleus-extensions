@@ -23,7 +23,14 @@
       "download": "archives/nucleus.lang-rust-1.0.0.tar.gz",
       "sha256": "ab0e719226e07dc71c8c8b14010a9c18b36da101a5957a2260ec040bf0c01f75",
       "size": 401,
-      "repository": "https://github.com/sofia-gros/nucleus"
+      "repository": "https://github.com/sofia-gros/nucleus",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-29",
+          "notes": "Nucleus の組み込みから、拡張機能の一覧へ移した。"
+        }
+      ]
     },
     {
       "id": "nucleus.minimap",
@@ -46,7 +53,29 @@
       "download": "archives/nucleus.minimap-1.3.0.tar.gz",
       "sha256": "c85e1926f914634f50d68f15ad105e0eb300b83d6501b7a3a84a7f4bfe154b7e",
       "size": 45913,
-      "repository": "https://github.com/sofia-gros/nucleus"
+      "repository": "https://github.com/sofia-gros/nucleus",
+      "history": [
+        {
+          "version": "1.3.0",
+          "date": "2026-11-28",
+          "notes": "エディタと同じ色で描く。ミニマップの上でホイールを回すと、エディタも動く（Nucleus v0.1.0-alpha.5 以降）。"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-11-28",
+          "notes": "大きさ（ズーム）の設定を足した（初めは 1.0）。"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-11-28",
+          "notes": "色のブロックか、実際の文字かを設定で選べるようにした。"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-28",
+          "notes": "最初の版。"
+        }
+      ]
     },
     {
       "id": "nucleus.theme-nord",
@@ -66,7 +95,14 @@
       "download": "archives/nucleus.theme-nord-1.0.0.tar.gz",
       "sha256": "eb8bb9a7627b378512da798aa165ab4d6cc32ae55438fa805659fc5c77b2bdae",
       "size": 1122,
-      "repository": "https://github.com/sofia-gros/nucleus"
+      "repository": "https://github.com/sofia-gros/nucleus",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-29",
+          "notes": "Nucleus の組み込みから、拡張機能の一覧へ移した。"
+        }
+      ]
     }
   ]
 }
