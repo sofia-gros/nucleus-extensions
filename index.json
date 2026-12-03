@@ -78,6 +78,53 @@
       ]
     },
     {
+      "id": "nucleus.mod-tools",
+      "name": "Horizon / Sunrise Mod Tools",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Make, build and run Horizon and Sunrise mods — a new-mod form, run configurations, hook and PlutoLib event search, manifest, data and PlutoLib completion, and a GUI layout editor.",
+      "api": {
+        "core": 1,
+        "ui": 1
+      },
+      "permissions": {
+        "editor": [
+          "read",
+          "edit",
+          "diagnostics"
+        ],
+        "network": [
+          "api.github.com",
+          "github.com"
+        ],
+        "process": [
+          "cargo",
+          "horizon-launcher"
+        ],
+        "ui": [
+          "tab",
+          "statusbar",
+          "dialog",
+          "titlebar"
+        ],
+        "workspace": [
+          "fs.read",
+          "fs.write"
+        ]
+      },
+      "download": "archives/nucleus.mod-tools-1.0.0.tar.gz",
+      "sha256": "416df441a855d4b7a1447143be6de1f9e8a501f5decc8da42d40c1e12aed49ab",
+      "size": 356319,
+      "repository": "https://github.com/sofia-gros/nucleus",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-03",
+          "notes": "最初の版。新しい Mod を作るフォーム、タイトルバーの ▶（ワールドへ直行、Horizon は差分ビルド）と Run の設定、hook と PlutoLib のイベントを探す、マニフェスト・データ・PlutoLib の補完、GUI エディタ。Nucleus 1.1.0 が要る。"
+        }
+      ]
+    },
+    {
       "id": "nucleus.theme-nord",
       "name": "Nord Theme",
       "version": "1.0.0",

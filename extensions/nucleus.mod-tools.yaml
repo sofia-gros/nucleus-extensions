@@ -1,0 +1,13 @@
+# 公式の Horizon / Sunrise Mod Tools（Nucleus 1.1.0 以降、拡張機能 API 1.6.0 が要る）。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/mod-tools
+# 強い権限を使う理由:
+# - workspace: [fs.write] … 新しい Mod のマニフェスト、GUI の配置と書き出したコード、PlutoLib の展開
+# - editor: [edit] … hook と PlutoLib のイベントをカーソルに入れる
+# - process: [cargo, horizon-launcher] … 公式の道具（cargo sunrise-mod / horizon-mod）とランチャーで作る・ビルド・起動・PlutoLib を入れる
+# - network: [api.github.com, github.com] … PlutoLib のリリースの一覧と pluto-lib.hnmod（sofia-gros/horizon-mods）
+download: archives/nucleus.mod-tools-1.0.0.tar.gz
+sha256: 416df441a855d4b7a1447143be6de1f9e8a501f5decc8da42d40c1e12aed49ab
+repository: https://github.com/sofia-gros/nucleus
+history:
+  - version: 1.0.0
+    date: "2026-12-03"
+    notes: 最初の版。新しい Mod を作るフォーム、タイトルバーの ▶（ワールドへ直行、Horizon は差分ビルド）と Run の設定、hook と PlutoLib のイベントを探す、マニフェスト・データ・PlutoLib の補完、GUI エディタ。Nucleus 1.1.0 が要る。
