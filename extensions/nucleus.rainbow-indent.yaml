@@ -1,0 +1,8 @@
+# 公式の Rainbow Indent。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/rainbow-indent
+download: archives/nucleus.rainbow-indent-1.0.0.tar.gz
+sha256: 7a0acc513bde0b54b1800beb38ad0c209912e542ba10154731bfd90c5bb97101
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/rainbow-indent
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

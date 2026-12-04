@@ -1,0 +1,11 @@
+# 公式の Go。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-go
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [go, gopls] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-go-1.0.0.tar.gz
+sha256: 2b7d00e0a9fde39dd61dd3967ad5ddcc0758141c8176df590c77f17b160b642b
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-go
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

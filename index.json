@@ -2,34 +2,1429 @@
   "version": 1,
   "extensions": [
     {
-      "id": "nucleus.lang-rust",
-      "name": "Rust",
+      "id": "nucleus.icons-jetbrains",
+      "name": "JetBrains Icons",
       "version": "1.0.0",
       "publisher": "nucleus",
-      "description": "Rust language support via rust-analyzer (diagnostics, completion, hover, go to definition).",
+      "description": "File and folder icons from IntelliJ IDEA Community Edition's new UI (Apache 2.0). Not affiliated with JetBrains.",
       "api": {
         "core": 1,
         "ui": null
       },
       "permissions": {
+        "theme": [
+          "icons"
+        ]
+      },
+      "download": "archives/nucleus.icons-jetbrains-1.0.0.tar.gz",
+      "sha256": "3ab45b708dfa331765b5f362ce7ab9d477b44d6ae2a07cf146618198e1a5ca67",
+      "size": 41821,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/icons-jetbrains",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "categories": [
+        "icons"
+      ]
+    },
+    {
+      "id": "nucleus.icons-material",
+      "name": "Material Icons",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "File and folder icons from the Material Icon Theme project (MIT). Not affiliated with its authors.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "permissions": {
+        "theme": [
+          "icons"
+        ]
+      },
+      "download": "archives/nucleus.icons-material-1.0.0.tar.gz",
+      "sha256": "e7acd44588c3321ae38770034362680ac70d10f3cade728323041e168d06df0d",
+      "size": 350135,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/icons-material",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "categories": [
+        "icons"
+      ]
+    },
+    {
+      "id": "nucleus.js-runtimes",
+      "name": "Node.js / Bun / Deno",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Run package.json scripts (npm, pnpm, yarn, bun) and deno.json tasks from the title bar, use the Deno language server in Deno projects, and Node.js, Bun and Deno snippets.",
+      "api": {
+        "core": 1,
+        "ui": 1
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "servers",
+          "snippets"
+        ],
+        "process": [
+          "npm",
+          "pnpm",
+          "yarn",
+          "bun",
+          "deno"
+        ],
+        "ui": [
+          "titlebar",
+          "dialog"
+        ],
+        "workspace": [
+          "fs.read"
+        ]
+      },
+      "download": "archives/nucleus.js-runtimes-1.0.0.tar.gz",
+      "sha256": "954904eee19c3f143184adf710218f4f4fc59650530e4de400f225b628b20372",
+      "size": 52928,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/js-runtimes",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "categories": [
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-bash",
+      "name": "Shell Script",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Bash / sh support via bash-language-server (errors with ShellCheck, completion, hover, go to definition), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
         "language": [
           "grammars",
+          "snippets",
           "servers"
         ],
         "process": [
-          "rust-analyzer"
+          "bash-language-server"
         ]
       },
-      "download": "archives/nucleus.lang-rust-1.0.0.tar.gz",
-      "sha256": "ab0e719226e07dc71c8c8b14010a9c18b36da101a5957a2260ec040bf0c01f75",
-      "size": 401,
-      "repository": "https://github.com/sofia-gros/nucleus",
+      "download": "archives/nucleus.lang-bash-1.0.0.tar.gz",
+      "sha256": "bd2b4a50be88dc65d0c16a110d4fa255a59d8fa64cb0895298fdeebd639e362d",
+      "size": 1327,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-bash",
       "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "bash",
+          "title": "Shell Script",
+          "extensions": [
+            "sh",
+            "bash",
+            "zsh"
+          ],
+          "file_names": [
+            "Dockerfile",
+            ".bashrc",
+            ".zshrc",
+            ".profile"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-c",
+      "name": "C / C++",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "C and C++ support via clangd (errors, completion, hover, go to definition, formatting; reads compile_commands.json), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "clangd"
+        ]
+      },
+      "download": "archives/nucleus.lang-c-1.0.0.tar.gz",
+      "sha256": "f2cb600c8e1c25600845b8bb8bb028760fe9e14c6c80e85a9e71507fc73995a6",
+      "size": 1665,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-c",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "c",
+          "title": "C",
+          "extensions": [
+            "c",
+            "h"
+          ]
+        },
+        {
+          "name": "cpp",
+          "title": "C++",
+          "extensions": [
+            "cc",
+            "cpp",
+            "cxx",
+            "hpp",
+            "hh"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-cmake",
+      "name": "CMake",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "CMake highlighting and snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets"
+        ]
+      },
+      "download": "archives/nucleus.lang-cmake-1.0.0.tar.gz",
+      "sha256": "1b24797009227fa8f0f191e5374c5dbf36eae90647908e64a15b63db9c56218c",
+      "size": 891,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-cmake",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "cmake",
+          "title": "CMake",
+          "extensions": [
+            "cmake"
+          ],
+          "file_names": [
+            "CMakeLists.txt"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-csharp",
+      "name": "C#",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "C# support via csharp-ls (errors, completion, hover, go to definition), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "csharp-ls"
+        ]
+      },
+      "download": "archives/nucleus.lang-csharp-1.0.0.tar.gz",
+      "sha256": "e519cef4f6d4a85fbbd76c939efd6f721b64a06734d832194771fd1d8ca35d7b",
+      "size": 1140,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-csharp",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "csharp",
+          "title": "C#",
+          "extensions": [
+            "cs",
+            "csx"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-css",
+      "name": "CSS / SCSS",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "CSS and SCSS support via the VS Code CSS language server (property and value completion, colour info, errors, hover), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "vscode-css-language-server"
+        ]
+      },
+      "download": "archives/nucleus.lang-css-1.0.0.tar.gz",
+      "sha256": "7e3a714772f0cf6cfa0d4723b51d0754aaa39d82a5f4760641825b2c1cbad554",
+      "size": 1440,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-css",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "css",
+          "title": "CSS",
+          "extensions": [
+            "css",
+            "scss"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-diff",
+      "name": "Diff",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Highlighting for diff and patch files.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars"
+        ]
+      },
+      "download": "archives/nucleus.lang-diff-1.0.0.tar.gz",
+      "sha256": "3db03814b8344529d9d479cab62f17477a236462f2f21904d049052d33d8cb73",
+      "size": 569,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-diff",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "diff",
+          "title": "Diff",
+          "extensions": [
+            "diff",
+            "patch"
+          ]
+        }
+      ],
+      "categories": [
+        "language"
+      ]
+    },
+    {
+      "id": "nucleus.lang-go",
+      "name": "Go",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Go support via gopls (errors, completion, hover, go to definition, formatting, imports), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "go",
+          "gopls"
+        ],
+        "test": [
+          "runners"
+        ]
+      },
+      "download": "archives/nucleus.lang-go-1.0.0.tar.gz",
+      "sha256": "2b7d00e0a9fde39dd61dd3967ad5ddcc0758141c8176df590c77f17b160b642b",
+      "size": 1446,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-go",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "go",
+          "title": "Go",
+          "extensions": [
+            "go"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets",
+        "testing"
+      ]
+    },
+    {
+      "id": "nucleus.lang-html",
+      "name": "HTML",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "HTML support via the VS Code HTML language server (tag and attribute completion, hover, formatting, embedded CSS and JS), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "vscode-html-language-server"
+        ]
+      },
+      "download": "archives/nucleus.lang-html-1.0.0.tar.gz",
+      "sha256": "7370e8590810483a58bc1e9c9cd82fc27882c6b162f69bf2fbce529825b27acc",
+      "size": 1628,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-html",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "html",
+          "title": "HTML",
+          "extensions": [
+            "html",
+            "htm"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-ini",
+      "name": "INI / Config",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Syntax colours and snippets for INI-style config files (.ini, .cfg, .conf, .cnf, .properties, .editorconfig, my.cnf, php.ini, .gitconfig).",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets"
+        ]
+      },
+      "download": "archives/nucleus.lang-ini-1.0.0.tar.gz",
+      "sha256": "34b2ce7fd49936997b90573c5ccc5ac5a4e10492c580048f3572e79108e4a95b",
+      "size": 3502,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-ini",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "ini",
+          "title": "INI",
+          "extensions": [
+            "ini",
+            "cfg",
+            "cnf",
+            "conf",
+            "properties",
+            "inf"
+          ],
+          "file_names": [
+            ".editorconfig",
+            ".gitconfig",
+            ".npmrc",
+            "my.cnf",
+            "php.ini"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-java",
+      "name": "Java",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Java support via Eclipse JDT Language Server (errors, completion, hover, go to definition, refactoring for Maven and Gradle projects), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "jdtls"
+        ]
+      },
+      "download": "archives/nucleus.lang-java-1.0.0.tar.gz",
+      "sha256": "2d8d6d2a1b86a6063a024de434b8221e298ad6ac035ecd870684a2c75116e702",
+      "size": 1643,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-java",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "java",
+          "title": "Java",
+          "extensions": [
+            "java"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-javascript",
+      "name": "JavaScript / TypeScript",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "JavaScript, TypeScript, JSX and TSX (React): errors, completion, hover, go to definition, rename and formatting via typescript-language-server, plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "node",
+          "typescript-language-server"
+        ],
+        "test": [
+          "runners"
+        ]
+      },
+      "download": "archives/nucleus.lang-javascript-1.0.0.tar.gz",
+      "sha256": "b42c62930372f7f41ca6a9cb1731600133376f47231efc4c1901d028def82dad",
+      "size": 3112,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-javascript",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "javascript",
+          "title": "JavaScript",
+          "extensions": [
+            "js",
+            "mjs",
+            "cjs"
+          ]
+        },
+        {
+          "name": "jsx",
+          "title": "JavaScript JSX",
+          "extensions": [
+            "jsx"
+          ]
+        },
+        {
+          "name": "typescript",
+          "title": "TypeScript",
+          "extensions": [
+            "ts",
+            "mts",
+            "cts"
+          ]
+        },
+        {
+          "name": "tsx",
+          "title": "TypeScript JSX",
+          "extensions": [
+            "tsx"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets",
+        "testing"
+      ]
+    },
+    {
+      "id": "nucleus.lang-json",
+      "name": "JSON",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "JSON support via the VS Code JSON language server (schema validation and completion for package.json, tsconfig.json and more, formatting), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "vscode-json-language-server"
+        ]
+      },
+      "download": "archives/nucleus.lang-json-1.0.0.tar.gz",
+      "sha256": "2486bccde37869ddeec1fc8b50df4c7b4b06fbb015aeb86de478977972ffc5b9",
+      "size": 1033,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-json",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "json",
+          "title": "JSON",
+          "extensions": [
+            "json",
+            "jsonc",
+            "json5"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-kotlin",
+      "name": "Kotlin",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Kotlin support via kotlin-language-server (errors, completion, hover, go to definition), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "kotlin-language-server"
+        ]
+      },
+      "download": "archives/nucleus.lang-kotlin-1.0.0.tar.gz",
+      "sha256": "92ff6fd4c26e25254a2650635a3b53f607a0c39b0f207c3af35f593cfc7e6559",
+      "size": 1056,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-kotlin",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "kotlin",
+          "title": "Kotlin",
+          "extensions": [
+            "kt",
+            "kts"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-lua",
+      "name": "Lua",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Lua support via lua-language-server (errors, completion, hover, go to definition), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "lua-language-server"
+        ]
+      },
+      "download": "archives/nucleus.lang-lua-1.0.0.tar.gz",
+      "sha256": "018f837b57f1088bb880869b0b15270b28ad4588c71ed226d378f1ff8442245d",
+      "size": 1032,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-lua",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "lua",
+          "title": "Lua",
+          "extensions": [
+            "lua"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-make",
+      "name": "Makefile",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Makefile highlighting.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars"
+        ]
+      },
+      "download": "archives/nucleus.lang-make-1.0.0.tar.gz",
+      "sha256": "115f6b4b40062dfdfb1799106820984630717c4c7eecc3faa6450bfb4e494b0f",
+      "size": 596,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-make",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "make",
+          "title": "Makefile",
+          "extensions": [
+            "mk",
+            "mak"
+          ],
+          "file_names": [
+            "Makefile",
+            "makefile",
+            "GNUmakefile"
+          ]
+        }
+      ],
+      "categories": [
+        "language"
+      ]
+    },
+    {
+      "id": "nucleus.lang-markdown",
+      "name": "Markdown",
+      "version": "1.1.0",
+      "publisher": "nucleus",
+      "description": "Markdown support: preview (Ctrl+Shift+V), headings in the outline, Marksman (links and headings: completion, go to definition, rename, broken-link errors) and snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "editor": [
+          "preview",
+          "outline"
+        ],
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "marksman"
+        ]
+      },
+      "download": "archives/nucleus.lang-markdown-1.1.0.tar.gz",
+      "sha256": "a60b1666776d80b31e2e7ec57d3282d8214f86065cfafbb5dd4f68eeb64944a7",
+      "size": 1373,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-markdown",
+      "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。プレビュー（Ctrl+Shift+V）と見出しのアウトライン、Marksman、スニペット。Nucleus 1.2.0 が要る。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "markdown",
+          "title": "Markdown",
+          "extensions": [
+            "md",
+            "markdown",
+            "mdx"
+          ]
+        },
+        {
+          "name": "markdown_inline",
+          "title": "Markdown (inline)"
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-php",
+      "name": "PHP",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "PHP support via Intelephense (errors, completion, hover, go to definition, formatting), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "intelephense"
+        ]
+      },
+      "download": "archives/nucleus.lang-php-1.0.0.tar.gz",
+      "sha256": "b6283c7dbef17c2c75130dcca18624b8c29bdd237e1fcd5a3c9a97166154f4e2",
+      "size": 1030,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-php",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "php",
+          "title": "PHP",
+          "extensions": [
+            "php",
+            "phtml"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-powershell",
+      "name": "PowerShell",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "PowerShell syntax colours and snippets (functions, parameters, pipelines, try/catch, classes).",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets"
+        ]
+      },
+      "download": "archives/nucleus.lang-powershell-1.0.0.tar.gz",
+      "sha256": "e5ff4699d8842230c6233c597eca35169603e5be8deffe5565b3c64d955f187e",
+      "size": 102750,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-powershell",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "powershell",
+          "title": "PowerShell",
+          "extensions": [
+            "ps1",
+            "psm1",
+            "psd1"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-python",
+      "name": "Python",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Python support via Pyright (type checking, completion, hover, go to definition, rename), debugging via debugpy, plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "debug": [
+          "adapters"
+        ],
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "pyright-langserver",
+          "python3"
+        ],
+        "test": [
+          "runners"
+        ]
+      },
+      "download": "archives/nucleus.lang-python-1.0.0.tar.gz",
+      "sha256": "b72bd20b8bfe4a38dd2895b998984f3f5cdb79644a161a9e517a0f61f887c278",
+      "size": 1758,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-python",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "python",
+          "title": "Python",
+          "extensions": [
+            "py",
+            "pyi"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets",
+        "debugger",
+        "testing"
+      ]
+    },
+    {
+      "id": "nucleus.lang-ruby",
+      "name": "Ruby",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Ruby support via Ruby LSP (errors, completion, hover, go to definition, formatting), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "ruby-lsp"
+        ]
+      },
+      "download": "archives/nucleus.lang-ruby-1.0.0.tar.gz",
+      "sha256": "d61f8b8f132cbb7613ad729abe7eee7c93bfce616c03223ea64d83ecbcbe446f",
+      "size": 1047,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-ruby",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "ruby",
+          "title": "Ruby",
+          "extensions": [
+            "rb",
+            "rake",
+            "gemspec"
+          ],
+          "file_names": [
+            "Gemfile",
+            "Rakefile"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-rust",
+      "name": "Rust",
+      "version": "1.1.0",
+      "publisher": "nucleus",
+      "description": "Rust language support via rust-analyzer (diagnostics, completion, hover, go to definition), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "servers",
+          "snippets"
+        ],
+        "process": [
+          "cargo",
+          "rust-analyzer"
+        ],
+        "test": [
+          "runners"
+        ]
+      },
+      "download": "archives/nucleus.lang-rust-1.1.0.tar.gz",
+      "sha256": "d1764ad41ffecae0a255a98411d309d3ee2af6eaf02bcc5a3f6ae537427de522",
+      "size": 2663,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-rust",
+      "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "notes": "スニペット、cargo test のテスト（テストの画面）、色分けの文法の宣言。Nucleus 1.2.0 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-11-29",
           "notes": "Nucleus の組み込みから、拡張機能の一覧へ移した。"
         }
+      ],
+      "languages": [
+        {
+          "name": "rust",
+          "extensions": [
+            "rs"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets",
+        "testing"
+      ]
+    },
+    {
+      "id": "nucleus.lang-sql",
+      "name": "SQL",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "SQL support: completion and formatting via sqls, plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "sqls"
+        ]
+      },
+      "download": "archives/nucleus.lang-sql-1.0.0.tar.gz",
+      "sha256": "9712c679c27352c182f0ef6b53f66708729c203bd9765d664e58010cbf19e29b",
+      "size": 1076,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-sql",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "sql",
+          "title": "SQL",
+          "extensions": [
+            "sql"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-toml",
+      "name": "TOML",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "TOML support: validation, completion and formatting via Taplo (with schemas for Cargo.toml, pyproject.toml…), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "taplo"
+        ]
+      },
+      "download": "archives/nucleus.lang-toml-1.0.0.tar.gz",
+      "sha256": "9e63ad7bd40669e39a55cffe9bdf4ae1ffa3226ee6c855d2665ee3f20883c2bb",
+      "size": 1275,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-toml",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "toml",
+          "title": "TOML",
+          "extensions": [
+            "toml"
+          ],
+          "file_names": [
+            "Cargo.lock"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-vue",
+      "name": "Vue",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Vue single-file components (.vue): errors, completion, hover and go to definition via the Vue language server (@vue/language-server 2.x), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "vue-language-server"
+        ]
+      },
+      "download": "archives/nucleus.lang-vue-1.0.0.tar.gz",
+      "sha256": "b1b37ae761818bc3175ffc245f7d2c68bb0957d1187fe5a00aaf7681e3d122b0",
+      "size": 9160,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-vue",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "vue",
+          "title": "Vue",
+          "extensions": [
+            "vue"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-yaml",
+      "name": "YAML",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "YAML support: completion, validation and hover from JSON Schemas (GitHub Actions, Kubernetes, docker-compose…) via yaml-language-server, plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "yaml-language-server"
+        ]
+      },
+      "download": "archives/nucleus.lang-yaml-1.0.0.tar.gz",
+      "sha256": "f716f97696e61790cc239951cf98e8088ebf72bdcfd46045503ee4ad81f642fa",
+      "size": 1614,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-yaml",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "yaml",
+          "title": "YAML",
+          "extensions": [
+            "yml",
+            "yaml"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
+      ]
+    },
+    {
+      "id": "nucleus.lang-zig",
+      "name": "Zig",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Zig support via ZLS (errors, completion, hover, go to definition, formatting), plus snippets.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "language": [
+          "grammars",
+          "snippets",
+          "servers"
+        ],
+        "process": [
+          "zls"
+        ]
+      },
+      "download": "archives/nucleus.lang-zig-1.0.0.tar.gz",
+      "sha256": "ab9c19c425ecb38828d9fa5ef5d500e6ce75a6ce1c71c2ed39fe040419d4edd2",
+      "size": 2088,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-zig",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "languages": [
+        {
+          "name": "zig",
+          "title": "Zig",
+          "extensions": [
+            "zig",
+            "zon"
+          ]
+        }
+      ],
+      "categories": [
+        "language",
+        "language-server",
+        "snippets"
       ]
     },
     {
@@ -80,18 +1475,22 @@
     {
       "id": "nucleus.mod-tools",
       "name": "Horizon / Sunrise Mod Tools",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "Make, build and run Horizon and Sunrise mods — a new-mod form, run configurations, hook and PlutoLib event search, manifest, data and PlutoLib completion, and a GUI layout editor.",
       "api": {
         "core": 1,
         "ui": 1
       },
+      "nucleus": ">=1.2.0",
       "permissions": {
         "editor": [
           "read",
           "edit",
           "diagnostics"
+        ],
+        "language": [
+          "snippets"
         ],
         "network": [
           "api.github.com",
@@ -112,43 +1511,240 @@
           "fs.write"
         ]
       },
-      "download": "archives/nucleus.mod-tools-1.0.0.tar.gz",
-      "sha256": "416df441a855d4b7a1447143be6de1f9e8a501f5decc8da42d40c1e12aed49ab",
-      "size": 356319,
-      "repository": "https://github.com/sofia-gros/nucleus",
+      "download": "archives/nucleus.mod-tools-1.1.0.tar.gz",
+      "sha256": "a5cb84d1cb6a1f7aa623a21f00e00e5f768daf1351763302e1caaaa1872ea895",
+      "size": 359651,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/mod-tools",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "notes": "スニペット（Sunrise `sr-`・Horizon `hz-`・PlutoLib `pl-`）。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-03",
           "notes": "最初の版。新しい Mod を作るフォーム、タイトルバーの ▶（ワールドへ直行、Horizon は差分ビルド）と Run の設定、hook と PlutoLib のイベントを探す、マニフェスト・データ・PlutoLib の補完、GUI エディタ。Nucleus 1.1.0 が要る。"
         }
+      ],
+      "categories": [
+        "snippets"
       ]
     },
     {
-      "id": "nucleus.theme-nord",
-      "name": "Nord Theme",
+      "id": "nucleus.rainbow-brackets",
+      "name": "Rainbow Brackets",
       "version": "1.0.0",
       "publisher": "nucleus",
-      "description": "An arctic, north-bluish theme (Nord palette) for Nucleus.",
+      "description": "Colors matching brackets — ( ), [ ] and { } — by how deeply they are nested, in every language with syntax highlighting. Every color can be changed in the settings.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "editor": [
+          "decorate"
+        ]
+      },
+      "download": "archives/nucleus.rainbow-brackets-1.0.0.tar.gz",
+      "sha256": "d736f6cb3ad0f05d6fa9e454e00d8842266b495170125dc7ee4e9642590a452c",
+      "size": 742,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/rainbow-brackets",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ]
+    },
+    {
+      "id": "nucleus.rainbow-indent",
+      "name": "Rainbow Indent",
+      "version": "1.0.0",
+      "publisher": "nucleus",
+      "description": "Colors each indentation level differently — just the guide lines, or the whole indentation. Every color can be changed in the settings.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "nucleus": ">=1.2.0",
+      "permissions": {
+        "editor": [
+          "decorate"
+        ]
+      },
+      "download": "archives/nucleus.rainbow-indent-1.0.0.tar.gz",
+      "sha256": "7a0acc513bde0b54b1800beb38ad0c209912e542ba10154731bfd90c5bb97101",
+      "size": 899,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/rainbow-indent",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ]
+    },
+    {
+      "id": "nucleus.theme-discord",
+      "name": "Discord Theme",
+      "version": "1.1.0",
+      "publisher": "nucleus",
+      "description": "Colours of Discord's app themes: Discord Dark and Discord Light (blurple accents). Includes matching syntax themes (code colors). Not affiliated with the product's maker.",
       "api": {
         "core": 1,
         "ui": null
       },
       "permissions": {
         "theme": [
-          "colors"
+          "colors",
+          "syntax"
         ]
       },
-      "download": "archives/nucleus.theme-nord-1.0.0.tar.gz",
-      "sha256": "eb8bb9a7627b378512da798aa165ab4d6cc32ae55438fa805659fc5c77b2bdae",
-      "size": 1122,
-      "repository": "https://github.com/sofia-gros/nucleus",
+      "download": "archives/nucleus.theme-discord-1.1.0.tar.gz",
+      "sha256": "3a68edf13a0f21004ef926c9d1b7ea71cd8ec975941fb6ddcec40767f6531d51",
+      "size": 2497,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-discord",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "categories": [
+        "theme"
+      ]
+    },
+    {
+      "id": "nucleus.theme-github",
+      "name": "GitHub Theme",
+      "version": "1.1.0",
+      "publisher": "nucleus",
+      "description": "Colours of GitHub's Primer themes: GitHub Dark and GitHub Light. Includes matching syntax themes (code colors). Not affiliated with the product's maker.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "permissions": {
+        "theme": [
+          "colors",
+          "syntax"
+        ]
+      },
+      "download": "archives/nucleus.theme-github-1.1.0.tar.gz",
+      "sha256": "116a4a7d1a8b317d791b2e619094e15c494da47917f118faed0ff912e6774e0c",
+      "size": 2562,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-github",
+      "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "categories": [
+        "theme"
+      ]
+    },
+    {
+      "id": "nucleus.theme-jetbrains",
+      "name": "JetBrains Theme",
+      "version": "1.1.0",
+      "publisher": "nucleus",
+      "description": "Colours of the JetBrains IDEs' new UI: JetBrains Dark and JetBrains Light. Includes matching syntax themes (code colors). Not affiliated with the product's maker.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "permissions": {
+        "theme": [
+          "colors",
+          "syntax"
+        ]
+      },
+      "download": "archives/nucleus.theme-jetbrains-1.1.0.tar.gz",
+      "sha256": "f93b3e99bf94c30ef664ff99bfd2bf037fc9434391d56c9ed15e62ffa12dca32",
+      "size": 2588,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-jetbrains",
+      "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "categories": [
+        "theme"
+      ]
+    },
+    {
+      "id": "nucleus.theme-nord",
+      "name": "Nord Theme",
+      "version": "1.1.0",
+      "publisher": "nucleus",
+      "description": "An arctic, north-bluish theme (Nord palette) for Nucleus, with a matching syntax theme.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "permissions": {
+        "theme": [
+          "colors",
+          "syntax"
+        ]
+      },
+      "download": "archives/nucleus.theme-nord-1.1.0.tar.gz",
+      "sha256": "cd9096ad4c63dbadf69bded8792133857dab56d33b7bba187a3d27701a7610bc",
+      "size": 1320,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-nord",
+      "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "notes": "コードの色分けの色（syntax テーマ）を UI テーマと別に選べるようにした。Nucleus 1.2.0 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-11-29",
           "notes": "Nucleus の組み込みから、拡張機能の一覧へ移した。"
         }
+      ],
+      "categories": [
+        "theme"
+      ]
+    },
+    {
+      "id": "nucleus.theme-vscode",
+      "name": "VS Code Theme",
+      "version": "1.1.0",
+      "publisher": "nucleus",
+      "description": "Colours of Visual Studio Code's default themes: VS Code Dark (Dark Modern) and VS Code Light (Light Modern). Includes matching syntax themes (code colors). Not affiliated with the product's maker.",
+      "api": {
+        "core": 1,
+        "ui": null
+      },
+      "permissions": {
+        "theme": [
+          "colors",
+          "syntax"
+        ]
+      },
+      "download": "archives/nucleus.theme-vscode-1.1.0.tar.gz",
+      "sha256": "54aa5c7cd56c612ce2df8e9960c0081075aa414a8af13097e2235430b1d03764",
+      "size": 2581,
+      "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-vscode",
+      "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-04",
+          "notes": "最初の版。"
+        }
+      ],
+      "categories": [
+        "theme"
       ]
     }
   ]

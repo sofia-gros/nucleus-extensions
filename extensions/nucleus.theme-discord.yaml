@@ -1,0 +1,8 @@
+# 公式の Discord Theme。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-discord
+download: archives/nucleus.theme-discord-1.1.0.tar.gz
+sha256: 3a68edf13a0f21004ef926c9d1b7ea71cd8ec975941fb6ddcec40767f6531d51
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-discord
+history:
+  - version: 1.1.0
+    date: "2026-12-04"
+    notes: 最初の版。

@@ -1,8 +1,11 @@
 # 公式の Rust のサポート（rust-analyzer は PATH にあるものを使う）。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-rust
-download: archives/nucleus.lang-rust-1.0.0.tar.gz
-sha256: ab0e719226e07dc71c8c8b14010a9c18b36da101a5957a2260ec040bf0c01f75
-repository: https://github.com/sofia-gros/nucleus
+download: archives/nucleus.lang-rust-1.1.0.tar.gz
+sha256: d1764ad41ffecae0a255a98411d309d3ee2af6eaf02bcc5a3f6ae537427de522
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-rust
 history:
+  - version: 1.1.0
+    date: "2026-12-04"
+    notes: スニペット、cargo test のテスト（テストの画面）、色分けの文法の宣言。Nucleus 1.2.0 が要る。
   - version: 1.0.0
     date: "2026-11-29"
     notes: Nucleus の組み込みから、拡張機能の一覧へ移した。

@@ -1,0 +1,11 @@
+# 公式の CSS / SCSS。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-css
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [vscode-css-language-server] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-css-1.0.0.tar.gz
+sha256: 7e3a714772f0cf6cfa0d4723b51d0754aaa39d82a5f4760641825b2c1cbad554
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-css
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

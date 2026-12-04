@@ -1,0 +1,11 @@
+# 公式の Node.js / Bun / Deno。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/js-runtimes
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [npm, pnpm, yarn, bun, deno] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.js-runtimes-1.0.0.tar.gz
+sha256: 954904eee19c3f143184adf710218f4f4fc59650530e4de400f225b628b20372
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/js-runtimes
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

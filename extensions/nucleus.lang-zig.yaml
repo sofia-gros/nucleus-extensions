@@ -1,0 +1,11 @@
+# 公式の Zig。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-zig
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [zls] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-zig-1.0.0.tar.gz
+sha256: ab9c19c425ecb38828d9fa5ef5d500e6ce75a6ce1c71c2ed39fe040419d4edd2
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-zig
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

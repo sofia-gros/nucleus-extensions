@@ -1,0 +1,11 @@
+# 公式の Markdown。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-markdown
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [marksman] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-markdown-1.1.0.tar.gz
+sha256: a60b1666776d80b31e2e7ec57d3282d8214f86065cfafbb5dd4f68eeb64944a7
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-markdown
+history:
+  - version: 1.1.0
+    date: "2026-12-04"
+    notes: 最初の版。プレビュー（Ctrl+Shift+V）と見出しのアウトライン、Marksman、スニペット。Nucleus 1.2.0 が要る。

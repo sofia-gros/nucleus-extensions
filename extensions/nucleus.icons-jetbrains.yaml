@@ -1,0 +1,8 @@
+# 公式の JetBrains Icons。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/icons-jetbrains
+download: archives/nucleus.icons-jetbrains-1.0.0.tar.gz
+sha256: 3ab45b708dfa331765b5f362ce7ab9d477b44d6ae2a07cf146618198e1a5ca67
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/icons-jetbrains
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

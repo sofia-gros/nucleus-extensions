@@ -1,0 +1,11 @@
+# 公式の TOML。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-toml
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [taplo] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-toml-1.0.0.tar.gz
+sha256: 9e63ad7bd40669e39a55cffe9bdf4ae1ffa3226ee6c855d2665ee3f20883c2bb
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-toml
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

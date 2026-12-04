@@ -1,0 +1,11 @@
+# 公式の Lua。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-lua
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [lua-language-server] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-lua-1.0.0.tar.gz
+sha256: 018f837b57f1088bb880869b0b15270b28ad4588c71ed226d378f1ff8442245d
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-lua
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

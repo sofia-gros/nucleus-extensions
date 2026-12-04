@@ -1,0 +1,8 @@
+# 公式の Material Icons。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/icons-material
+download: archives/nucleus.icons-material-1.0.0.tar.gz
+sha256: e7acd44588c3321ae38770034362680ac70d10f3cade728323041e168d06df0d
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/icons-material
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。
