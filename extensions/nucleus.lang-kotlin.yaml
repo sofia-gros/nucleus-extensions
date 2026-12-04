@@ -1,0 +1,11 @@
+# 公式の Kotlin。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-kotlin
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [kotlin-language-server] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-kotlin-1.0.0.tar.gz
+sha256: 92ff6fd4c26e25254a2650635a3b53f607a0c39b0f207c3af35f593cfc7e6559
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-kotlin
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

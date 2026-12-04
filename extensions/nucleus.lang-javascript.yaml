@@ -1,0 +1,11 @@
+# 公式の JavaScript / TypeScript。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-javascript
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [node, typescript-language-server] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-javascript-1.0.0.tar.gz
+sha256: b42c62930372f7f41ca6a9cb1731600133376f47231efc4c1901d028def82dad
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-javascript
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

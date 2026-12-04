@@ -1,0 +1,11 @@
+# 公式の Ruby。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-ruby
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [ruby-lsp] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-ruby-1.0.0.tar.gz
+sha256: d61f8b8f132cbb7613ad729abe7eee7c93bfce616c03223ea64d83ecbcbe446f
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-ruby
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

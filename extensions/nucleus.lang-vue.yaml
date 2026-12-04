@@ -1,0 +1,11 @@
+# 公式の Vue。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-vue
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [vue-language-server] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-vue-1.0.0.tar.gz
+sha256: b1b37ae761818bc3175ffc245f7d2c68bb0957d1187fe5a00aaf7681e3d122b0
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-vue
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

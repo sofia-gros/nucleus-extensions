@@ -1,0 +1,8 @@
+# 公式の Diff。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-diff
+download: archives/nucleus.lang-diff-1.0.0.tar.gz
+sha256: 3db03814b8344529d9d479cab62f17477a236462f2f21904d049052d33d8cb73
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-diff
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

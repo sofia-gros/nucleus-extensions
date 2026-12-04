@@ -1,0 +1,11 @@
+# 公式の C / C++。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-c
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [clangd] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-c-1.0.0.tar.gz
+sha256: f2cb600c8e1c25600845b8bb8bb028760fe9e14c6c80e85a9e71507fc73995a6
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-c
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

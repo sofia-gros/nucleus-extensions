@@ -1,0 +1,11 @@
+# 公式の PHP。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-php
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [intelephense] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-php-1.0.0.tar.gz
+sha256: b6283c7dbef17c2c75130dcca18624b8c29bdd237e1fcd5a3c9a97166154f4e2
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-php
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

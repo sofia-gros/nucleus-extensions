@@ -1,0 +1,11 @@
+# 公式の Shell Script。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-bash
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [bash-language-server] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-bash-1.0.0.tar.gz
+sha256: bd2b4a50be88dc65d0c16a110d4fa255a59d8fa64cb0895298fdeebd639e362d
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-bash
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

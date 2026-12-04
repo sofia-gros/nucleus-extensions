@@ -1,0 +1,8 @@
+# 公式の INI / Config。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-ini
+download: archives/nucleus.lang-ini-1.0.0.tar.gz
+sha256: 34b2ce7fd49936997b90573c5ccc5ac5a4e10492c580048f3572e79108e4a95b
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-ini
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

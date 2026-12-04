@@ -1,0 +1,11 @@
+# 公式の SQL。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-sql
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [sqls] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-sql-1.0.0.tar.gz
+sha256: 9712c679c27352c182f0ef6b53f66708729c203bd9765d664e58010cbf19e29b
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-sql
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

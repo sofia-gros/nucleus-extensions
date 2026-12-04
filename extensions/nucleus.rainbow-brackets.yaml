@@ -1,0 +1,8 @@
+# 公式の Rainbow Brackets。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/rainbow-brackets
+download: archives/nucleus.rainbow-brackets-1.0.0.tar.gz
+sha256: d736f6cb3ad0f05d6fa9e454e00d8842266b495170125dc7ee4e9642590a452c
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/rainbow-brackets
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

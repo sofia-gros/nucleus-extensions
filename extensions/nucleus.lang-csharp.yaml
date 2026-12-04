@@ -1,0 +1,11 @@
+# 公式の C#。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-csharp
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [csharp-ls] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-csharp-1.0.0.tar.gz
+sha256: e519cef4f6d4a85fbbd76c939efd6f721b64a06734d832194771fd1d8ca35d7b
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-csharp
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

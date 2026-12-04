@@ -1,0 +1,11 @@
+# 公式の JSON。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-json
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [vscode-json-language-server] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-json-1.0.0.tar.gz
+sha256: 2486bccde37869ddeec1fc8b50df4c7b4b06fbb015aeb86de478977972ffc5b9
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-json
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

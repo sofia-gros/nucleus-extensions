@@ -1,0 +1,8 @@
+# 公式の GitHub Theme。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-github
+download: archives/nucleus.theme-github-1.1.0.tar.gz
+sha256: 116a4a7d1a8b317d791b2e619094e15c494da47917f118faed0ff912e6774e0c
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-github
+history:
+  - version: 1.1.0
+    date: "2026-12-04"
+    notes: 最初の版。

@@ -1,0 +1,8 @@
+# 公式の CMake。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-cmake
+download: archives/nucleus.lang-cmake-1.0.0.tar.gz
+sha256: 1b24797009227fa8f0f191e5374c5dbf36eae90647908e64a15b63db9c56218c
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-cmake
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

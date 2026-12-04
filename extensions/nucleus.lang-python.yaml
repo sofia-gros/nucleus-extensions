@@ -1,0 +1,12 @@
+# 公式の Python。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-python
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [pyright-langserver, python3] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+# - debug: [adapters] … デバッグアダプターを起動する
+download: archives/nucleus.lang-python-1.0.0.tar.gz
+sha256: b72bd20b8bfe4a38dd2895b998984f3f5cdb79644a161a9e517a0f61f887c278
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-python
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

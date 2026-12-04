@@ -1,0 +1,11 @@
+# 公式の HTML。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-html
+# 強い権限を使う理由:
+# - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
+# - process: [vscode-html-language-server] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
+download: archives/nucleus.lang-html-1.0.0.tar.gz
+sha256: 7370e8590810483a58bc1e9c9cd82fc27882c6b162f69bf2fbce529825b27acc
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-html
+history:
+  - version: 1.0.0
+    date: "2026-12-04"
+    notes: 最初の版。

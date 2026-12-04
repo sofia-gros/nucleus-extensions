@@ -1,8 +1,11 @@
 # 公式の Nord のテーマ。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-nord
-download: archives/nucleus.theme-nord-1.0.0.tar.gz
-sha256: eb8bb9a7627b378512da798aa165ab4d6cc32ae55438fa805659fc5c77b2bdae
-repository: https://github.com/sofia-gros/nucleus
+download: archives/nucleus.theme-nord-1.1.0.tar.gz
+sha256: cd9096ad4c63dbadf69bded8792133857dab56d33b7bba187a3d27701a7610bc
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-nord
 history:
+  - version: 1.1.0
+    date: "2026-12-04"
+    notes: コードの色分けの色（syntax テーマ）を UI テーマと別に選べるようにした。Nucleus 1.2.0 が要る。
   - version: 1.0.0
     date: "2026-11-29"
     notes: Nucleus の組み込みから、拡張機能の一覧へ移した。

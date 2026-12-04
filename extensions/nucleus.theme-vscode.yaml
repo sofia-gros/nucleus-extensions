@@ -1,0 +1,8 @@
+# 公式の VS Code Theme。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-vscode
+download: archives/nucleus.theme-vscode-1.1.0.tar.gz
+sha256: 54aa5c7cd56c612ce2df8e9960c0081075aa414a8af13097e2235430b1d03764
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/theme-vscode
+history:
+  - version: 1.1.0
+    date: "2026-12-04"
+    notes: 最初の版。
