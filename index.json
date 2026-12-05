@@ -111,14 +111,14 @@
     {
       "id": "nucleus.lang-bash",
       "name": "Shell Script",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "Bash / sh support via bash-language-server (errors with ShellCheck, completion, hover, go to definition), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -129,11 +129,16 @@
           "bash-language-server"
         ]
       },
-      "download": "archives/nucleus.lang-bash-1.0.0.tar.gz",
-      "sha256": "bd2b4a50be88dc65d0c16a110d4fa255a59d8fa64cb0895298fdeebd639e362d",
-      "size": 1327,
+      "download": "archives/nucleus.lang-bash-1.1.0.tar.gz",
+      "sha256": "38424bb9502d17d69d0fad954deb0affe217091c84b8b05acaa153af6925f073",
+      "size": 1336,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-bash",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -166,14 +171,14 @@
     {
       "id": "nucleus.lang-c",
       "name": "C / C++",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "C and C++ support via clangd (errors, completion, hover, go to definition, formatting; reads compile_commands.json), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -184,11 +189,16 @@
           "clangd"
         ]
       },
-      "download": "archives/nucleus.lang-c-1.0.0.tar.gz",
-      "sha256": "f2cb600c8e1c25600845b8bb8bb028760fe9e14c6c80e85a9e71507fc73995a6",
-      "size": 1665,
+      "download": "archives/nucleus.lang-c-1.1.0.tar.gz",
+      "sha256": "905f0ec8daf67c6acf6bcacca1ba527856ae44472cfce53e836c3b13a13d01cc",
+      "size": 1688,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-c",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -270,14 +280,14 @@
     {
       "id": "nucleus.lang-csharp",
       "name": "C#",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "C# support via csharp-ls (errors, completion, hover, go to definition), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -288,11 +298,16 @@
           "csharp-ls"
         ]
       },
-      "download": "archives/nucleus.lang-csharp-1.0.0.tar.gz",
-      "sha256": "e519cef4f6d4a85fbbd76c939efd6f721b64a06734d832194771fd1d8ca35d7b",
-      "size": 1140,
+      "download": "archives/nucleus.lang-csharp-1.1.0.tar.gz",
+      "sha256": "929fc6b73a9f8def989f227f194d3db8a473cb96ce657973fa15a1e9f6039d1b",
+      "size": 1155,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-csharp",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -318,14 +333,14 @@
     {
       "id": "nucleus.lang-css",
       "name": "CSS / SCSS",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
-      "description": "CSS and SCSS support via the VS Code CSS language server (property and value completion, colour info, errors, hover), plus snippets.",
+      "description": "CSS and SCSS support: property and value completion, colour info, errors, hover, plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -336,11 +351,16 @@
           "vscode-css-language-server"
         ]
       },
-      "download": "archives/nucleus.lang-css-1.0.0.tar.gz",
-      "sha256": "7e3a714772f0cf6cfa0d4723b51d0754aaa39d82a5f4760641825b2c1cbad554",
-      "size": 1440,
+      "download": "archives/nucleus.lang-css-1.1.0.tar.gz",
+      "sha256": "f46aa0c857a0cfd54aaf153be113142fb6eb1c59838e82469a8d2328ba739efd",
+      "size": 1469,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-css",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -407,14 +427,14 @@
     {
       "id": "nucleus.lang-go",
       "name": "Go",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "Go support via gopls (errors, completion, hover, go to definition, formatting, imports), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -429,11 +449,16 @@
           "runners"
         ]
       },
-      "download": "archives/nucleus.lang-go-1.0.0.tar.gz",
-      "sha256": "2b7d00e0a9fde39dd61dd3967ad5ddcc0758141c8176df590c77f17b160b642b",
-      "size": 1446,
+      "download": "archives/nucleus.lang-go-1.1.0.tar.gz",
+      "sha256": "4dcbcde192854d8cb9a1721b775864a2b38e7e8d0b6b3b1df3546fff71228125",
+      "size": 1452,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-go",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -459,14 +484,14 @@
     {
       "id": "nucleus.lang-html",
       "name": "HTML",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
-      "description": "HTML support via the VS Code HTML language server (tag and attribute completion, hover, formatting, embedded CSS and JS), plus snippets.",
+      "description": "HTML support: tag and attribute completion, hover, formatting, embedded CSS and JS, plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -477,11 +502,16 @@
           "vscode-html-language-server"
         ]
       },
-      "download": "archives/nucleus.lang-html-1.0.0.tar.gz",
-      "sha256": "7370e8590810483a58bc1e9c9cd82fc27882c6b162f69bf2fbce529825b27acc",
-      "size": 1628,
+      "download": "archives/nucleus.lang-html-1.1.0.tar.gz",
+      "sha256": "ae663ad0c1bb86282b7d2b46b6117025174fe74cf2511709a0521100f42235ad",
+      "size": 1655,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-html",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -561,14 +591,14 @@
     {
       "id": "nucleus.lang-java",
       "name": "Java",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "Java support via Eclipse JDT Language Server (errors, completion, hover, go to definition, refactoring for Maven and Gradle projects), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -579,11 +609,16 @@
           "jdtls"
         ]
       },
-      "download": "archives/nucleus.lang-java-1.0.0.tar.gz",
-      "sha256": "2d8d6d2a1b86a6063a024de434b8221e298ad6ac035ecd870684a2c75116e702",
-      "size": 1643,
+      "download": "archives/nucleus.lang-java-1.1.0.tar.gz",
+      "sha256": "102fe9ff48d7569eebb4548f52cde340b5d706ee9b221cedf10192cf0e5789b3",
+      "size": 1663,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-java",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -608,14 +643,14 @@
     {
       "id": "nucleus.lang-javascript",
       "name": "JavaScript / TypeScript",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "JavaScript, TypeScript, JSX and TSX (React): errors, completion, hover, go to definition, rename and formatting via typescript-language-server, plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -630,11 +665,16 @@
           "runners"
         ]
       },
-      "download": "archives/nucleus.lang-javascript-1.0.0.tar.gz",
-      "sha256": "b42c62930372f7f41ca6a9cb1731600133376f47231efc4c1901d028def82dad",
-      "size": 3112,
+      "download": "archives/nucleus.lang-javascript-1.1.0.tar.gz",
+      "sha256": "97d961b949895905a8c85a989655876a90a2f472847969697ded44864830da14",
+      "size": 3121,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-javascript",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -685,14 +725,14 @@
     {
       "id": "nucleus.lang-json",
       "name": "JSON",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
-      "description": "JSON support via the VS Code JSON language server (schema validation and completion for package.json, tsconfig.json and more, formatting), plus snippets.",
+      "description": "JSON support: schema validation and completion for package.json, tsconfig.json and more, formatting, plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -703,11 +743,16 @@
           "vscode-json-language-server"
         ]
       },
-      "download": "archives/nucleus.lang-json-1.0.0.tar.gz",
-      "sha256": "2486bccde37869ddeec1fc8b50df4c7b4b06fbb015aeb86de478977972ffc5b9",
-      "size": 1033,
+      "download": "archives/nucleus.lang-json-1.1.0.tar.gz",
+      "sha256": "29c4e55371e91311017826ab99b6db51f13f077f2c66eb6df6d35593c4b07bee",
+      "size": 1061,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-json",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -734,14 +779,14 @@
     {
       "id": "nucleus.lang-kotlin",
       "name": "Kotlin",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "Kotlin support via kotlin-language-server (errors, completion, hover, go to definition), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -752,11 +797,16 @@
           "kotlin-language-server"
         ]
       },
-      "download": "archives/nucleus.lang-kotlin-1.0.0.tar.gz",
-      "sha256": "92ff6fd4c26e25254a2650635a3b53f607a0c39b0f207c3af35f593cfc7e6559",
-      "size": 1056,
+      "download": "archives/nucleus.lang-kotlin-1.1.0.tar.gz",
+      "sha256": "9f590e1941f8e227af5833978bdd1b7f79afccbee28e12864f12536f78b818f6",
+      "size": 1074,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-kotlin",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -782,14 +832,14 @@
     {
       "id": "nucleus.lang-lua",
       "name": "Lua",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "Lua support via lua-language-server (errors, completion, hover, go to definition), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -800,11 +850,16 @@
           "lua-language-server"
         ]
       },
-      "download": "archives/nucleus.lang-lua-1.0.0.tar.gz",
-      "sha256": "018f837b57f1088bb880869b0b15270b28ad4588c71ed226d378f1ff8442245d",
-      "size": 1032,
+      "download": "archives/nucleus.lang-lua-1.1.0.tar.gz",
+      "sha256": "20f4bc62924b925fbdd7aca6369afbf9aa14455f26451179d2f80827b60ed226",
+      "size": 1048,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-lua",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -875,14 +930,14 @@
     {
       "id": "nucleus.lang-markdown",
       "name": "Markdown",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "publisher": "nucleus",
       "description": "Markdown support: preview (Ctrl+Shift+V), headings in the outline, Marksman (links and headings: completion, go to definition, rename, broken-link errors) and snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "editor": [
           "preview",
@@ -897,11 +952,16 @@
           "marksman"
         ]
       },
-      "download": "archives/nucleus.lang-markdown-1.1.0.tar.gz",
-      "sha256": "a60b1666776d80b31e2e7ec57d3282d8214f86065cfafbb5dd4f68eeb64944a7",
-      "size": 1373,
+      "download": "archives/nucleus.lang-markdown-1.2.0.tar.gz",
+      "sha256": "7370962a0adf9a8a92cb24bc7b356d7135236b1e681d0bc7dfbaf99d825968de",
+      "size": 1399,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-markdown",
       "history": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-04",
@@ -932,14 +992,14 @@
     {
       "id": "nucleus.lang-php",
       "name": "PHP",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "PHP support via Intelephense (errors, completion, hover, go to definition, formatting), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -950,11 +1010,16 @@
           "intelephense"
         ]
       },
-      "download": "archives/nucleus.lang-php-1.0.0.tar.gz",
-      "sha256": "b6283c7dbef17c2c75130dcca18624b8c29bdd237e1fcd5a3c9a97166154f4e2",
-      "size": 1030,
+      "download": "archives/nucleus.lang-php-1.1.0.tar.gz",
+      "sha256": "d510ebf6fdaba6aea829a56e1db42018c666451f0ebfe3cbe2296fd28c0dc167",
+      "size": 1044,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-php",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -1024,14 +1089,14 @@
     {
       "id": "nucleus.lang-python",
       "name": "Python",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "Python support via Pyright (type checking, completion, hover, go to definition, rename), debugging via debugpy, plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "debug": [
           "adapters"
@@ -1049,11 +1114,16 @@
           "runners"
         ]
       },
-      "download": "archives/nucleus.lang-python-1.0.0.tar.gz",
-      "sha256": "b72bd20b8bfe4a38dd2895b998984f3f5cdb79644a161a9e517a0f61f887c278",
-      "size": 1758,
+      "download": "archives/nucleus.lang-python-1.1.0.tar.gz",
+      "sha256": "a22fb558ba8524a7e14b8ee49fa751038737413a53f39f460b51382699f343fd",
+      "size": 1762,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-python",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -1081,14 +1151,14 @@
     {
       "id": "nucleus.lang-ruby",
       "name": "Ruby",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "Ruby support via Ruby LSP (errors, completion, hover, go to definition, formatting), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -1099,11 +1169,16 @@
           "ruby-lsp"
         ]
       },
-      "download": "archives/nucleus.lang-ruby-1.0.0.tar.gz",
-      "sha256": "d61f8b8f132cbb7613ad729abe7eee7c93bfce616c03223ea64d83ecbcbe446f",
-      "size": 1047,
+      "download": "archives/nucleus.lang-ruby-1.1.0.tar.gz",
+      "sha256": "5df67f88b9a5d6ad6786b5dfcea2535af3686689278fa97113518798ca1e6611",
+      "size": 1068,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-ruby",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -1134,14 +1209,14 @@
     {
       "id": "nucleus.lang-rust",
       "name": "Rust",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "publisher": "nucleus",
       "description": "Rust language support via rust-analyzer (diagnostics, completion, hover, go to definition), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -1156,11 +1231,16 @@
           "runners"
         ]
       },
-      "download": "archives/nucleus.lang-rust-1.1.0.tar.gz",
-      "sha256": "d1764ad41ffecae0a255a98411d309d3ee2af6eaf02bcc5a3f6ae537427de522",
-      "size": 2663,
+      "download": "archives/nucleus.lang-rust-1.2.0.tar.gz",
+      "sha256": "513fd693205610a00919fc46d6576412b62b2370b412810fb112d20335aa3a3e",
+      "size": 2729,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-rust",
       "history": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-05",
+          "notes": "スニペット、cargo test のテスト（テストの画面）、色分けの文法の宣言。Nucleus 1.2.0 が要る。"
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-04",
@@ -1190,14 +1270,14 @@
     {
       "id": "nucleus.lang-sql",
       "name": "SQL",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "SQL support: completion and formatting via sqls, plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -1208,11 +1288,16 @@
           "sqls"
         ]
       },
-      "download": "archives/nucleus.lang-sql-1.0.0.tar.gz",
-      "sha256": "9712c679c27352c182f0ef6b53f66708729c203bd9765d664e58010cbf19e29b",
-      "size": 1076,
+      "download": "archives/nucleus.lang-sql-1.1.0.tar.gz",
+      "sha256": "67f9bdeee9fb672dee514fcd52a64d2cd6d8585b8ea9eb2d1bc152892312a0f5",
+      "size": 1078,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-sql",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -1237,14 +1322,14 @@
     {
       "id": "nucleus.lang-toml",
       "name": "TOML",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "TOML support: validation, completion and formatting via Taplo (with schemas for Cargo.toml, pyproject.toml…), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -1255,11 +1340,16 @@
           "taplo"
         ]
       },
-      "download": "archives/nucleus.lang-toml-1.0.0.tar.gz",
-      "sha256": "9e63ad7bd40669e39a55cffe9bdf4ae1ffa3226ee6c855d2665ee3f20883c2bb",
-      "size": 1275,
+      "download": "archives/nucleus.lang-toml-1.1.0.tar.gz",
+      "sha256": "e837fb31542b782e23e9c23a2cad98c6a5cffa1f87293cb8bfe10773633eb5df",
+      "size": 1285,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-toml",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -1287,14 +1377,14 @@
     {
       "id": "nucleus.lang-vue",
       "name": "Vue",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "Vue single-file components (.vue): errors, completion, hover and go to definition via the Vue language server (@vue/language-server 2.x), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -1305,11 +1395,16 @@
           "vue-language-server"
         ]
       },
-      "download": "archives/nucleus.lang-vue-1.0.0.tar.gz",
-      "sha256": "b1b37ae761818bc3175ffc245f7d2c68bb0957d1187fe5a00aaf7681e3d122b0",
-      "size": 9160,
+      "download": "archives/nucleus.lang-vue-1.1.0.tar.gz",
+      "sha256": "0748a83eeaf808bbb263efd7b1afb845de19fd2f85381ae009fb74ccc330049c",
+      "size": 9165,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-vue",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -1334,14 +1429,14 @@
     {
       "id": "nucleus.lang-yaml",
       "name": "YAML",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "YAML support: completion, validation and hover from JSON Schemas (GitHub Actions, Kubernetes, docker-compose…) via yaml-language-server, plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -1352,11 +1447,16 @@
           "yaml-language-server"
         ]
       },
-      "download": "archives/nucleus.lang-yaml-1.0.0.tar.gz",
-      "sha256": "f716f97696e61790cc239951cf98e8088ebf72bdcfd46045503ee4ad81f642fa",
-      "size": 1614,
+      "download": "archives/nucleus.lang-yaml-1.1.0.tar.gz",
+      "sha256": "f22e3b64a95122a4a46ac4bf8248c8811f43f6963a33da3b8580e48e5e52e952",
+      "size": 1626,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-yaml",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
@@ -1382,14 +1482,14 @@
     {
       "id": "nucleus.lang-zig",
       "name": "Zig",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "nucleus",
       "description": "Zig support via ZLS (errors, completion, hover, go to definition, formatting), plus snippets.",
       "api": {
         "core": 1,
         "ui": null
       },
-      "nucleus": ">=1.2.0",
+      "nucleus": ">=1.2.1",
       "permissions": {
         "language": [
           "grammars",
@@ -1400,11 +1500,16 @@
           "zls"
         ]
       },
-      "download": "archives/nucleus.lang-zig-1.0.0.tar.gz",
-      "sha256": "ab9c19c425ecb38828d9fa5ef5d500e6ce75a6ce1c71c2ed39fe040419d4edd2",
-      "size": 2088,
+      "download": "archives/nucleus.lang-zig-1.1.0.tar.gz",
+      "sha256": "b98ef2f077daf8f4648e4fe22864353e22763a683fac95870cb464b485de96e7",
+      "size": 2113,
       "repository": "https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-zig",
       "history": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": "言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。"
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-04",
