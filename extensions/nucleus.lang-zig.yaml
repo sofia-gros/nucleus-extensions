@@ -2,10 +2,13 @@
 # 強い権限を使う理由:
 # - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
 # - process: [zls] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
-download: archives/nucleus.lang-zig-1.0.0.tar.gz
-sha256: ab9c19c425ecb38828d9fa5ef5d500e6ce75a6ce1c71c2ed39fe040419d4edd2
+download: archives/nucleus.lang-zig-1.1.0.tar.gz
+sha256: b98ef2f077daf8f4648e4fe22864353e22763a683fac95870cb464b485de96e7
 repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-zig
 history:
+  - version: 1.1.0
+    date: "2026-12-05"
+    notes: 言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。
   - version: 1.0.0
     date: "2026-12-04"
     notes: 最初の版。

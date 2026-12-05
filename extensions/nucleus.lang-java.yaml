@@ -2,10 +2,13 @@
 # 強い権限を使う理由:
 # - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
 # - process: [jdtls] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
-download: archives/nucleus.lang-java-1.0.0.tar.gz
-sha256: 2d8d6d2a1b86a6063a024de434b8221e298ad6ac035ecd870684a2c75116e702
+download: archives/nucleus.lang-java-1.1.0.tar.gz
+sha256: 102fe9ff48d7569eebb4548f52cde340b5d706ee9b221cedf10192cf0e5789b3
 repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-java
 history:
+  - version: 1.1.0
+    date: "2026-12-05"
+    notes: 言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。
   - version: 1.0.0
     date: "2026-12-04"
     notes: 最初の版。

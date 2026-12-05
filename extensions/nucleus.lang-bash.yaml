@@ -2,10 +2,13 @@
 # 強い権限を使う理由:
 # - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
 # - process: [bash-language-server] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
-download: archives/nucleus.lang-bash-1.0.0.tar.gz
-sha256: bd2b4a50be88dc65d0c16a110d4fa255a59d8fa64cb0895298fdeebd639e362d
+download: archives/nucleus.lang-bash-1.1.0.tar.gz
+sha256: 38424bb9502d17d69d0fad954deb0affe217091c84b8b05acaa153af6925f073
 repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-bash
 history:
+  - version: 1.1.0
+    date: "2026-12-05"
+    notes: 言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。
   - version: 1.0.0
     date: "2026-12-04"
     notes: 最初の版。

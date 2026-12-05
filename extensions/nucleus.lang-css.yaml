@@ -2,10 +2,13 @@
 # 強い権限を使う理由:
 # - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
 # - process: [vscode-css-language-server] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
-download: archives/nucleus.lang-css-1.0.0.tar.gz
-sha256: 7e3a714772f0cf6cfa0d4723b51d0754aaa39d82a5f4760641825b2c1cbad554
+download: archives/nucleus.lang-css-1.1.0.tar.gz
+sha256: f46aa0c857a0cfd54aaf153be113142fb6eb1c59838e82469a8d2328ba739efd
 repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-css
 history:
+  - version: 1.1.0
+    date: "2026-12-05"
+    notes: 言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。
   - version: 1.0.0
     date: "2026-12-04"
     notes: 最初の版。

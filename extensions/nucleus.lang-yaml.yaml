@@ -2,10 +2,13 @@
 # 強い権限を使う理由:
 # - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
 # - process: [yaml-language-server] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
-download: archives/nucleus.lang-yaml-1.0.0.tar.gz
-sha256: f716f97696e61790cc239951cf98e8088ebf72bdcfd46045503ee4ad81f642fa
+download: archives/nucleus.lang-yaml-1.1.0.tar.gz
+sha256: f22e3b64a95122a4a46ac4bf8248c8811f43f6963a33da3b8580e48e5e52e952
 repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-yaml
 history:
+  - version: 1.1.0
+    date: "2026-12-05"
+    notes: 言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。
   - version: 1.0.0
     date: "2026-12-04"
     notes: 最初の版。

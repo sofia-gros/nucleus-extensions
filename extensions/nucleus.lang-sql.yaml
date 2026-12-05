@@ -2,10 +2,13 @@
 # 強い権限を使う理由:
 # - language: [servers] … 言語サーバー（PATH にあるもの）を起動する
 # - process: [sqls] … 言語サーバー・テスト・デバッガーなどのコマンドを動かす
-download: archives/nucleus.lang-sql-1.0.0.tar.gz
-sha256: 9712c679c27352c182f0ef6b53f66708729c203bd9765d664e58010cbf19e29b
+download: archives/nucleus.lang-sql-1.1.0.tar.gz
+sha256: 67f9bdeee9fb672dee514fcd52a64d2cd6d8585b8ea9eb2d1bc152892312a0f5
 repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/lang-sql
 history:
+  - version: 1.1.0
+    date: "2026-12-05"
+    notes: 言語サーバーが見つからないとき、Nucleus が入れ方を案内するようにした。Nucleus 1.2.1 が要る。
   - version: 1.0.0
     date: "2026-12-04"
     notes: 最初の版。
