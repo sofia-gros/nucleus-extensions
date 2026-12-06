@@ -1,0 +1,11 @@
+# 公式の Claude Code。ソース: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/ai-claude
+# 強い権限を使う理由:
+# - process: [npx] … AI のプログラム（npm のパッケージ）を npx で動かす
+# - ai: [agents] … AI（ACP のエージェント）を起動する。AI はプロジェクトのファイルを読み書きし、コマンドを動かせる
+download: archives/nucleus.ai-claude-1.0.0.tar.gz
+sha256: 189e310794b2c59c43fdd6946a257aff1fb4032f8affc105b0c8f33d3073c70a
+repository: https://github.com/sofia-gros/nucleus/tree/master/extensions-src/ai-claude
+history:
+  - version: 1.0.0
+    date: "2026-12-06"
+    notes: 最初の版。AI パネル（Ctrl+Alt+I）で使う。Node.js（npx）と Nucleus 1.3.0 が要る。
